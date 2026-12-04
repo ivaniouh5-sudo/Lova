@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lova Pet — acessórios para transformar a rotina do seu melhor amigo em momentos de carinho.">
+<meta name="theme-color" content="#fff9ee">
+<title>Lova Pet | Amor em cada patinha</title>
+<link rel="icon" href="assets/img/pet.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<div class="topline">🐾 &nbsp; Pequenos cuidados. Grandes momentos de amor.</div>
+<header class="header wrap">
+<a class="brand" href="#inicio"><span class="brand-icon">♥</span> lova<span>pet.</span></a>
+<nav aria-label="Navegação principal"><a href="#produtos">Produtos</a><a href="#beneficios">Por que Lova?</a><a href="#faq">Dúvidas</a></nav>
+<button class="cart-btn" id="cart-open" aria-label="Abrir carrinho">Sacola <span id="cart-count">0</span></button>
+</header>
+<main id="main">
+<section class="hero wrap" id="inicio">
+<div class="hero-copy"><span class="eyebrow">PARA QUEM É FAMÍLIA</span><h1>Mais amor.<br>Mais <em>patinhas.</em></h1><p>Conforto, diversão e carinho em cada detalhe. Descubra acessórios que deixam a vida do seu pet ainda mais feliz.</p><a class="btn primary" href="#produtos">Encontrar meu favorito <span aria-hidden="true">↗</span></a><div class="mini">♡ Feito para a rotina de cães e gatos</div></div>
+<div class="hero-art"><img src="assets/img/pet.svg" alt="Ilustração de um cachorro sorridente e um gato, cercados de corações"><div class="art-tag">Um mundo de carinho <span>✦</span></div></div>
+</section>
+<section class="benefits wrap" id="beneficios" aria-label="Benefícios">
+<div><span class="benefit-icon">♡</span><div><strong>Carinho em cada escolha</strong><small>Acessórios para o dia a dia</small></div></div>
+<div><span class="benefit-icon">✳</span><div><strong>Mais diversão</strong><small>Momentos juntos são especiais</small></div></div>
+<div><span class="benefit-icon">☀</span><div><strong>Conforto para seu pet</strong><small>Cuide de quem você ama</small></div></div>
+</section>
+<section class="products wrap" id="produtos">
+<div class="section-heading"><div><span class="eyebrow">ESCOLHAS DA LOVA</span><h2>Favoritos de quatro patas.</h2></div><p>Encontre o mimo perfeito para o seu companheiro.</p></div>
+<div class="filters" aria-label="Filtrar produtos"><button data-filter="all" aria-pressed="true">Todos</button><button data-filter="dog" aria-pressed="false">Cães</button><button data-filter="cat" aria-pressed="false">Gatos</button></div>
+<div id="product-grid" class="product-grid"></div><noscript>Ative o JavaScript para visualizar os produtos e a sacola.</noscript>
+</section>
+<section class="story wrap"><div class="story-inner"><span class="story-icon" aria-hidden="true">♥</span><div><span class="eyebrow">AMOR SEM MEDIDA</span><h2>Seu pet é muito mais que um pet.</h2><p>É companhia, alegria e parte da família. Cada pequeno gesto de cuidado é uma maneira de dizer: você é especial.</p><a href="#produtos" class="btn primary">Escolher um mimo</a></div></div></section>
+<section class="faq wrap" id="faq"><span class="eyebrow">TIRE SUAS DÚVIDAS</span><h2>Quer saber mais?</h2>
+<details><summary>Os acessórios são para cães e gatos?</summary><p>O catálogo demonstrativo reúne opções para os dois. Use os filtros para encontrar os acessórios de cada espécie.</p></details>
+<details><summary>Como faço um pedido?</summary><p>Adicione os itens à sacola. Esta versão é uma demonstração; o atendimento comercial será habilitado quando a loja configurar seu WhatsApp.</p></details>
+<details><summary>Como calcular o frete?</summary><p>Frete, disponibilidade e prazos ainda precisam ser configurados pela loja antes da operação comercial.</p></details>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-icon">♥</span> lova<span>pet.</span></a><p>Amor em cada patinha.</p><small>Projeto demonstrativo • Produtos e preços ilustrativos.</small></div></footer>
+<dialog id="cart" aria-labelledby="cart-title"><div class="drawer-head"><h2 id="cart-title">Sua sacola</h2><button id="cart-close" class="close" aria-label="Fechar sacola">×</button></div><div id="cart-items" class="cart-items"></div><div class="drawer-footer"><div class="total"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div><small>Frete não incluído.</small><button class="btn primary" id="checkout">Enviar pedido</button><p id="checkout-status" role="status"></p></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
